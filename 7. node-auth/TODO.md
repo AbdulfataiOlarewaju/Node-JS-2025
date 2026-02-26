@@ -1,0 +1,3 @@
+- [x] Add req.body check in registerUser function
+- [x] Add req.body check in loginUser function
+- [ ] Test register and login endpoints with proper Content-Type and body
